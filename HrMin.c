@@ -1,0 +1,9 @@
+#include <stdio.h>
+int main() {
+    float hours, minutes;
+    printf("enter time in hours:");
+    scanf("%f", &hours);
+    minutes = hours * 60;
+    printf("%.2f hours = %.2f minutes\n", hours, minutes);
+    return 0;
+}

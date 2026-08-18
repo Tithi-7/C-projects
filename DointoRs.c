@@ -1,0 +1,9 @@
+#include <stdio.h>
+int main() {
+    float dollars, rupees;
+    printf("enter amount in dollars:");
+    scanf("%f", &dollars);
+    rupees = dollars * 48;
+    printf("%.2f dollars = %.2f rupees\n", dollars, rupees);
+    return 0;
+}
